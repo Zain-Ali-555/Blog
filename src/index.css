@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; /* transparent background */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a1a1aa; /* zinc-400 */
+  border-radius: 9999px; /* fully rounded */
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #a1a1aa transparent;
+}
